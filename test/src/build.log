@@ -1,0 +1,162 @@
+Compiler version: 4.8 (R2008a) 
+mcc -o 'test' -W 'WinMain:test' -d 'D:\RA_DOCUMENT\MATLAB_Code\test\src' -T 'link:exe' -v -N -p 'nnet' -p 'optim' -p 'stats' -p 'images' 'D:\RA_DOCUMENT\MATLAB_Code\GUI_main.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\classification_kfold_sigma.asv' -a 'D:\RA_DOCUMENT\MATLAB_Code\classification_kfold_sigma.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\distri.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\EERtest.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\featureblock.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\featureselection.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\folderSubFolder_IRMA.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\GUI_main.fig' -a 'D:\RA_DOCUMENT\MATLAB_Code\GUI_main.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\kfold_part.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\kfold_part_classes.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\perf_class.mat' -a 'D:\RA_DOCUMENT\MATLAB_Code\perfcurve.m' -a 'D:\RA_DOCUMENT\MATLAB_Code\selectimagefolder.m'  
+Processing C:\Program Files\MATLAB\R2008a\toolbox\nnet\mcc.enc 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\matlab\mcc.enc 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\stats\mcc.enc 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\images\mcc.enc 
+Processing D:\RA_DOCUMENT\MATLAB_Code\GUI_main.fig 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\shared\imageslib\mcc.enc 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\matlab\guide\guideopts.fig 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\matlab\winfun\actxcontrolselect.fig 
+Processing C:\Program Files\MATLAB\R2008a\toolbox\matlab\winfun\actxcontrolcreateproperty.fig 
+Processing include files... 
+2 item(s) added. 
+Processing directories installed with MCR... 
+The file D:\RA_DOCUMENT\MATLAB_Code\test\src\mccExcludedFiles.log contains a list of functions excluded from the CTF archive. 
+1 item(s) added. 
+Generating MATLAB path for the compiled application... 
+Created 52 path items. 
+Begin validation of MEX files: Tue Nov 07 19:20:29 2017 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\clc.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\clc.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\clc.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\deploywhich.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\readline.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\cq.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\ditherc.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\ditherc.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\ditherc.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\grayto8.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\grayto8.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\grayto8.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\grayxform.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\imfilter_mex.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\imhistc.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\imhistc.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\imhistc.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\imlincombc.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\immultmex.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\ind2rgb8c.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\int16touint16.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\intlutc.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\radonc.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\radonc.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\radonc.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\resizeColumnsCore.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\images\private\uint16toint16.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\iptcheckinput.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\iptcheckinput.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\iptcheckinput.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\private\iptregistry.mexw64'. 
+Found M-file 'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\private\iptregistry.m'. 
+MEX file  
+    'C:\Program Files\MATLAB\R2008a\toolbox\images\iptutils\private\iptregistry.mexw64'  
+ is valid. It contains 'mexFunction.' 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\medformats\private\bitparse.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\medformats\private\dicom_decode_rle_segment.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\medformats\private\dicomlookup_helper.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\medformats\private\dicomparse.mexw64'. 
+No conflicting M-file found. 
+Validating 'C:\Program Files\MATLAB\R2008a\toolbox\images\medformats\private\tobits.mexw64'. 
+No conflicting M-file found. 
+End validation of MEX files: Tue Nov 07 19:20:29 2017 
+Deleting 24 temporary MEX authorization files. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_22582_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_10030_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_12254_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_2039_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_28770_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_20330_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_27176_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_12378_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_8371_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_13394_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_805_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_4743_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_26111_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_18222_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_12169_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_13999_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_29896_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_17231_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_29428_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_12612_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_29129_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_21584_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_15652_6548.auth'. 
+Removing: 'C:\Users\DIPTI\AppData\Local\Temp\mathworks_tmp_6548_7003_6548.auth'. 
+Parsing file "D:\RA_DOCUMENT\MATLAB_Code\GUI_main.m" 
+	(Referenced from: "Compiler Command Line"). 
+Parsing file "C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\deployprint.m" 
+	(Referenced from: "Compiler Command Line"). 
+Parsing file "C:\Program Files\MATLAB\R2008a\toolbox\compiler\deploy\printdlg.m" 
+	(Referenced from: "Compiler Command Line"). 
+Generating file "D:\RA_DOCUMENT\MATLAB_Code\test\src\test_main.c". 
+Generating file "D:\RA_DOCUMENT\MATLAB_Code\test\src\readme.txt". 
+Generating file "D:\RA_DOCUMENT\MATLAB_Code\test\src\test_mcc_component_data.c". 
+Executing command: mbuild  -O -v -output "test" -I"D:\RA_DOCUMENT\MATLAB_Code\test\src" "D:\RA_DOCUMENT\MATLAB_Code\test\src\test_main.c" "D:\RA_DOCUMENT\MATLAB_Code\test\src\test_mcc_component_data.c" -link exe -outdir "D:\RA_DOCUMENT\MATLAB_Code\test\src" 
+ This is mbuild Copyright 1984-2006 The MathWorks, Inc. 
+ 
+-> Default options filename found in C:\Users\DIPTI\AppData\Roaming\MathWorks\MATLAB\R2008a 
+---------------------------------------------------------------- 
+->    Options file           = C:\Users\DIPTI\AppData\Roaming\MathWorks\MATLAB\R2008a\compopts.bat 
+->    COMPILER               = cl 
+->    Compiler flags: 
+         COMPFLAGS           = -c -Zp8 -GR -W3 -EHsc- -Zc:wchar_t- -nologo /D_CRT_SECURE_NO_DEPRECATE 
+         OPTIMFLAGS          = -O2 -DNDEBUG 
+         DEBUGFLAGS          = -Z7 -MD 
+         arguments           =  -ID:\RA_DOCUMENT\MATLAB_Code\test\src 
+         Name switch         = /Fo 
+->    Pre-linking commands   =  
+->    LINKER                 = link 
+->    Link directives: 
+         LINKFLAGS           = /MACHINE:AMD64 kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /LIBPATH:"C:\PROGRA~1\MATLAB\R2008a\extern\lib\win64\microsoft" /nologo /manifest /manifestfile:"D:\RA_DOCUMENT\MATLAB_Code\test\src\test.msvc.manifest" mclmcrrt.lib 
+         LINKFLAGSPOST       =  
+         Name directive      = /out:"D:\RA_DOCUMENT\MATLAB_Code\test\src\test.exe" 
+         File link directive =  
+         Lib. link directive =  
+         Rsp file indicator  = @ 
+->    Resource Compiler      = rc /fo "D:\RA_DOCUMENT\MATLAB_Code\test\src\.res" 
+->    Resource Linker        =  
+---------------------------------------------------------------- 
+ 
+  Could not find the compiler "cl" on the DOS path. 
+  Use mbuild -setup to configure your environment properly. 
+ 
+ 
+  C:\PROGRA~1\MATLAB\R2008A\BIN\MEX.PL: Error: Unable to locate compiler. 
+ 
+'cmd' is not recognized as an internal or external command, 
+operable program or batch file. 
+Error: An error occurred while shelling out to mbuild (error code = 1). 
+Unable to build executable. 
+??? Error using ==> mcc
+Error executing mcc, return status = 1.
+

@@ -1,0 +1,278 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffa8ed95b6b, pid=6220, tid=1584
+#
+# JRE version: 6.0_17-b04
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (14.3-b01 mixed mode windows-amd64 )
+# Problematic frame:
+# C  [ntdll.dll+0x35b6b]
+#
+# If you would like to submit a bug report, please visit:
+#   http://java.sun.com/webapps/bugreport/crash.jsp
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000070316000):  JavaThread "Thread-341" [_thread_in_native, id=1584, stack(0x0000000110fc0000,0x0000000114fc0000)]
+
+siginfo: ExceptionCode=0xc0000005, writing address 0x0000000000000024
+
+Registers:
+EAX=0x0000000000000000, EBX=0x000000000f221e60, ECX=0x000000000f221e60, EDX=0xffffffffffffffff
+ESP=0x0000000114fbc6a0, EBP=0x00007ff5ffe72000, ESI=0x0000000000000000, EDI=0x0000000000000000
+EIP=0x00007ffa8ed95b6b, EFLAGS=0x0000000000010213
+
+Top of Stack: (sp=0x0000000114fbc6a0)
+0x0000000114fbc6a0:   ffffffffffffffff 000000000f221e60
+0x0000000114fbc6b0:   0000000000000000 0000000114fbc8f0
+0x0000000114fbc6c0:   0000000000000000 000000000f221e30
+0x0000000114fbc6d0:   0000000004190000 00000000fffffffa
+0x0000000114fbc6e0:   00007ff5ffe72000 00007ffa8ed8a9b9
+0x0000000114fbc6f0:   0000000000000000 0000000000000000
+0x0000000114fbc700:   000000000f221e40 000000000f221e40
+0x0000000114fbc710:   0000000124fed1a0 00007ffa8c24fd3e
+0x0000000114fbc720:   0000b516de6a4bd5 00007ffa8ed681f8
+0x0000000114fbc730:   0000000000000003 0000000000000001
+0x0000000114fbc740:   0000000000000000 0000000114fbc8b0
+0x0000000114fbc750:   0000000000000000 0000000000000000
+0x0000000114fbc760:   0000000000000001 00007ffa8ed95069
+0x0000000114fbc770:   0000000124fed1a0 0000000000000000
+0x0000000114fbc780:   000000000f221e60 00007ffa833e29d5
+0x0000000114fbc790:   0000000114fbc8f0 000000000f221e40 
+
+Instructions: (pc=0x00007ffa8ed95b6b)
+0x00007ffa8ed95b5b:   c3 00 00 00 48 8b 03 44 8b e7 48 83 f8 ff 74 03
+0x00007ffa8ed95b6b:   ff 40 24 4c 8b 6b 18 4c 8d 35 37 d5 10 00 33 ed 
+
+
+Stack: [0x0000000110fc0000,0x0000000114fc0000],  sp=0x0000000114fbc6a0,  free space=65521k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [ntdll.dll+0x35b6b]
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  com.mathworks.util.NativeJava.showNativeFileDialogMulti(JZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;I)Ljava/lang/Object;+0
+j  com.mathworks.mwswing.MJFileChooserPerPlatform$RunnableNativeDispatch.runNative()V+37
+j  com.mathworks.mwswing.MJFileChooserPerPlatform$RunnableNativeDispatch.runWindows()V+22
+j  com.mathworks.mwswing.MJFileChooserPerPlatform$RunnableNativeDispatch.run()V+7
+j  java.lang.Thread.run()V+11
+v  ~StubRoutines::call_stub
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+=>0x0000000070316000 JavaThread "Thread-341" [_thread_in_native, id=1584, stack(0x0000000110fc0000,0x0000000114fc0000)]
+  0x0000000070318000 JavaThread "Thread-340" [_thread_in_native, id=4336, stack(0x000000012bac0000,0x000000012fac0000)]
+  0x000000007030f800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=6640, stack(0x00000000f4fc0000,0x00000000f8fc0000)]
+  0x0000000070315000 JavaThread "CM Execution" [_thread_blocked, id=8112, stack(0x000000009fff0000,0x00000000a3ff0000)]
+  0x0000000063339800 JavaThread "Simulink Project Canvas" [_thread_blocked, id=7908, stack(0x0000000144030000,0x0000000148030000)]
+  0x000000007030e800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=3896, stack(0x000000001e030000,0x0000000022030000)]
+  0x000000007030a000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=7104, stack(0x00000000cdf90000,0x00000000d1f90000)]
+  0x0000000070314800 JavaThread "Active Reference Queue Daemon" daemon [_thread_blocked, id=8072, stack(0x000000013bbe0000,0x000000013fbe0000)]
+  0x0000000070309000 JavaThread "Timer-2" daemon [_thread_blocked, id=4368, stack(0x0000000120fc0000,0x0000000124fc0000)]
+  0x0000000070309800 JavaThread "Foxtrot Single Worker Thread #1" daemon [_thread_blocked, id=212, stack(0x000000011cfc0000,0x0000000120fc0000)]
+  0x0000000070310000 JavaThread "Timer-1" daemon [_thread_blocked, id=2624, stack(0x0000000100fc0000,0x0000000104fc0000)]
+  0x000000007030d000 JavaThread "com.jniwrapper.NativeResourceCollector" daemon [_thread_blocked, id=4344, stack(0x00000000e4fc0000,0x00000000e8fc0000)]
+  0x000000007030e000 JavaThread "ClipboardMonitor Timer" daemon [_thread_blocked, id=3412, stack(0x00000000ecfc0000,0x00000000f0fc0000)]
+  0x000000007030c800 JavaThread "Explorer NavigationContext request queue" daemon [_thread_blocked, id=4964, stack(0x00000000e8fc0000,0x00000000ecfc0000)]
+  0x000000007030b800 JavaThread "AddressBar directory emptiness poller" daemon [_thread_blocked, id=220, stack(0x00000000e0fc0000,0x00000000e4fc0000)]
+  0x000000007030b000 JavaThread "Explorer Refresh Service 1820401176" daemon [_thread_blocked, id=4120, stack(0x00000000dcfc0000,0x00000000e0fc0000)]
+  0x0000000063336800 JavaThread "Thread-4" daemon [_thread_blocked, id=2260, stack(0x00000000d3ff0000,0x00000000d7ff0000)]
+  0x0000000063335800 JavaThread "TimerQueue" daemon [_thread_blocked, id=6340, stack(0x00000000c3ff0000,0x00000000c7ff0000)]
+  0x000000006333c000 JavaThread "Prefs Updater" daemon [_thread_blocked, id=8016, stack(0x00000000bbff0000,0x00000000bfff0000)]
+  0x0000000063338000 JavaThread "Thread-3" daemon [_thread_blocked, id=4720, stack(0x00000000abff0000,0x00000000afff0000)]
+  0x000000006333b800 JavaThread "AWT-EventQueue-0" [_thread_blocked, id=420, stack(0x00000000a7ff0000,0x00000000abff0000)]
+  0x0000000063335000 JavaThread "AWT-Shutdown" [_thread_blocked, id=892, stack(0x0000000097ff0000,0x000000009bff0000)]
+  0x000000006333a000 JavaThread "FelixPackageAdmin" daemon [_thread_blocked, id=3504, stack(0x00000000b7ff0000,0x00000000bbff0000)]
+  0x0000000062f40000 JavaThread "FelixStartLevel" daemon [_thread_blocked, id=3388, stack(0x00000000b3ff0000,0x00000000b7ff0000)]
+  0x0000000062f78000 JavaThread "FelixDispatchQueue" daemon [_thread_blocked, id=9356, stack(0x00000000afff0000,0x00000000b3ff0000)]
+  0x0000000062f28000 JavaThread "com.google.common.base.internal.Finalizer" daemon [_thread_blocked, id=2676, stack(0x00000000a3ff0000,0x00000000a7ff0000)]
+  0x0000000062ee3800 JavaThread "AWT-Windows" daemon [_thread_in_native, id=2872, stack(0x000000009bff0000,0x000000009fff0000)]
+  0x0000000062ad1800 JavaThread "Java2D Disposer" daemon [_thread_blocked, id=1260, stack(0x0000000093ff0000,0x0000000097ff0000)]
+  0x0000000062a22800 JavaThread "Timer-0" [_thread_blocked, id=5184, stack(0x000000008fff0000,0x0000000093ff0000)]
+  0x00000000629ac800 JavaThread "EventMgr Dispatcher" daemon [_thread_in_native, id=9724, stack(0x000000008bff0000,0x000000008fff0000)]
+  0x000000005b560800 JavaThread "Low Memory Detector" daemon [_thread_blocked, id=9312, stack(0x0000000083ff0000,0x0000000087ff0000)]
+  0x0000000033e4e000 JavaThread "CompilerThread1" daemon [_thread_blocked, id=7236, stack(0x000000007fff0000,0x0000000083ff0000)]
+  0x0000000033e4d000 JavaThread "CompilerThread0" daemon [_thread_blocked, id=3420, stack(0x000000007bc70000,0x000000007fc70000)]
+  0x000000005b551800 JavaThread "Attach Listener" daemon [_thread_blocked, id=9984, stack(0x000000006bd90000,0x000000006fd90000)]
+  0x000000005b524000 JavaThread "Finalizer" daemon [_thread_blocked, id=4068, stack(0x0000000067d90000,0x000000006bd90000)]
+  0x000000005b523800 JavaThread "Reference Handler" daemon [_thread_blocked, id=8308, stack(0x0000000063d90000,0x0000000067d90000)]
+  0x0000000033d5e800 JavaThread "main" [_thread_in_native, id=3036, stack(0x0000000000050000,0x0000000004050000)]
+
+Other Threads:
+  0x0000000033e37800 VMThread [stack: 0x000000005d370000,0x0000000061370000] [id=7284]
+  0x000000005b5a9800 WatcherThread [stack: 0x0000000087ff0000,0x000000008bff0000] [id=6052]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ PSYoungGen      total 13632K, used 9482K [0x0000000048260000, 0x00000000492d0000, 0x000000004b360000)
+  eden space 10688K, 67% used [0x0000000048260000,0x0000000048976de8,0x0000000048cd0000)
+  from space 2944K, 75% used [0x0000000048ff0000,0x000000004921bb70,0x00000000492d0000)
+  to   space 3072K, 0% used [0x0000000048cd0000,0x0000000048cd0000,0x0000000048fd0000)
+ PSOldGen        total 87680K, used 79829K [0x000000003ef60000, 0x0000000044500000, 0x0000000048260000)
+  object space 87680K, 91% used [0x000000003ef60000,0x0000000043d55740,0x0000000044500000)
+ PSPermGen       total 131072K, used 88391K [0x0000000036f60000, 0x000000003ef60000, 0x000000003ef60000)
+  object space 131072K, 67% used [0x0000000036f60000,0x000000003c5b1d18,0x000000003ef60000)
+
+Dynamic libraries:
+0x0000000140000000 - 0x0000000140028000 	C:\Program Files\MATLAB\R2013a\bin\win64\MATLAB.exe
+0x00007ffa8ed60000 - 0x00007ffa8ef22000 	C:\windows\SYSTEM32\ntdll.dll
+0x00007ffa8c4d0000 - 0x00007ffa8c57d000 	C:\windows\system32\KERNEL32.DLL
+0x00007ffa8c240000 - 0x00007ffa8c41d000 	C:\windows\system32\KERNELBASE.dll
+0x0000000074460000 - 0x0000000074515000 	C:\Program Files\MATLAB\R2013a\bin\win64\libut.dll
+0x0000000073f70000 - 0x0000000074112000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwfl.dll
+0x0000000180000000 - 0x000000018032f000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwservices.dll
+0x0000000074970000 - 0x0000000074a18000 	C:\Program Files\MATLAB\R2013a\bin\win64\mcr.dll
+0x00007ffa8cbf0000 - 0x00007ffa8cbf8000 	C:\windows\system32\PSAPI.DLL
+0x00007ffa8ead0000 - 0x00007ffa8eaec000 	C:\windows\system32\imagehlp.dll
+0x00007ffa8e3c0000 - 0x00007ffa8e466000 	C:\windows\system32\ADVAPI32.dll
+0x00007ffa8e470000 - 0x00007ffa8e50d000 	C:\windows\system32\msvcrt.dll
+0x00007ffa8e670000 - 0x00007ffa8e6cb000 	C:\windows\system32\sechost.dll
+0x00007ffa8c580000 - 0x00007ffa8c703000 	C:\windows\system32\GDI32.dll
+0x00007ffa8ca50000 - 0x00007ffa8cb76000 	C:\windows\system32\RPCRT4.dll
+0x00007ffa8b7b0000 - 0x00007ffa8b7fa000 	C:\windows\system32\POWRPROF.dll
+0x00007ffa8eb30000 - 0x00007ffa8ec07000 	C:\windows\system32\COMDLG32.dll
+0x00007ffa8ec10000 - 0x00007ffa8ed5e000 	C:\windows\system32\USER32.dll
+0x00007ffa8c710000 - 0x00007ffa8c98c000 	C:\windows\system32\combase.dll
+0x0000000010290000 - 0x00000000103e6000 	C:\Program Files\MATLAB\R2013a\bin\win64\mvm.dll
+0x00007ffa8cd40000 - 0x00007ffa8e263000 	C:\windows\system32\SHELL32.dll
+0x00007ffa8baa0000 - 0x00007ffa8bb53000 	C:\windows\system32\shcore.dll
+0x0000000062810000 - 0x00000000628a8000 	C:\Program Files\MATLAB\R2013a\bin\win64\MSVCP100.dll
+0x00007ffa8bb60000 - 0x00007ffa8c189000 	C:\windows\system32\windows.storage.dll
+0x00007ffa8c9f0000 - 0x00007ffa8ca41000 	C:\windows\system32\SHLWAPI.dll
+0x00007ffa8ccd0000 - 0x00007ffa8cd39000 	C:\windows\system32\WS2_32.dll
+0x0000000062730000 - 0x0000000062802000 	C:\Program Files\MATLAB\R2013a\bin\win64\MSVCR100.dll
+0x00007ffa8b780000 - 0x00007ffa8b78f000 	C:\windows\system32\kernel.appcore.dll
+0x00007ffa8e890000 - 0x00007ffa8e898000 	C:\windows\system32\NSI.dll
+0x00007ffa8e270000 - 0x00007ffa8e3b1000 	C:\windows\system32\ole32.dll
+0x00000000758a0000 - 0x000000007595f000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwi18n.dll
+0x00007ffa8b790000 - 0x00007ffa8b7a3000 	C:\windows\system32\profapi.dll
+0x0000000004160000 - 0x0000000004181000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwmfl_scalar.dll
+0x00007ffa8cc00000 - 0x00007ffa8ccc2000 	C:\windows\system32\OLEAUT32.dll
+0x0000000062720000 - 0x0000000062729000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_system-vc100-mt-1_49.dll
+0x0000000062700000 - 0x0000000062711000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_thread-vc100-mt-1_49.dll
+0x0000000000020000 - 0x000000000002d000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwresource_core.dll
+0x00007ffa7b9c0000 - 0x00007ffa7ba4c000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_log-vc100-mt-1_49.dll
+0x000000007a350000 - 0x000000007a737000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwMATLAB_res.dll
+0x00000000624a0000 - 0x00000000625de000 	C:\Program Files\MATLAB\R2013a\bin\win64\icuuc49.dll
+0x00000000626f0000 - 0x0000000062700000 	C:\Program Files\MATLAB\R2013a\bin\win64\icuio49.dll
+0x00007ffa80770000 - 0x00007ffa807a3000 	C:\Program Files\MATLAB\R2013a\bin\win64\tbb.dll
+0x00000000626e0000 - 0x00000000626ee000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_date_time-vc100-mt-1_49.dll
+0x00000000626b0000 - 0x00000000626dc000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_filesystem-vc100-mt-1_49.dll
+0x0000000075000000 - 0x00000000753b1000 	C:\Program Files\MATLAB\R2013a\bin\win64\iqm.dll
+0x00000000623c0000 - 0x000000006249f000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_regex-vc100-mt-1_49.dll
+0x0000000062690000 - 0x00000000626a1000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_signals-vc100-mt-1_49.dll
+0x0000000079fb0000 - 0x0000000079fdf000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwbridge.dll
+0x0000000075a20000 - 0x0000000075b0b000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmx.dll
+0x0000000010410000 - 0x000000001045e000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwregexp.dll
+0x0000000075f10000 - 0x0000000075f57000 	C:\Program Files\MATLAB\R2013a\bin\win64\mpath.dll
+0x0000000010460000 - 0x0000000010484000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmex.dll
+0x000000007b680000 - 0x000000007bc66000 	C:\Program Files\MATLAB\R2013a\bin\win64\mlutil.dll
+0x0000000074e80000 - 0x0000000074f30000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_dispatcher.dll
+0x000000007b0a0000 - 0x000000007b2f6000 	C:\Program Files\MATLAB\R2013a\bin\win64\mcos.dll
+0x0000000073cc0000 - 0x0000000073e0e000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwgui.dll
+0x0000000010490000 - 0x0000000010dd3000 	C:\Program Files\MATLAB\R2013a\bin\win64\hg.dll
+0x0000000010de0000 - 0x0000000010ecb000 	C:\Program Files\MATLAB\R2013a\bin\win64\hgutils.dll
+0x0000000010ed0000 - 0x0000000010ef2000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwMATLAB_settings_res.dll
+0x0000000010f00000 - 0x0000000010f06000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwnativedisplay.dll
+0x0000000010f10000 - 0x0000000011718000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_interpreter.dll
+0x00007ffa88a10000 - 0x00007ffa88b9a000 	C:\windows\SYSTEM32\dbghelp.dll
+0x0000000075710000 - 0x00000000757d8000 	C:\Program Files\MATLAB\R2013a\bin\win64\jmi.dll
+0x00007ffa898e0000 - 0x00007ffa898f0000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_iostreams-vc100-mt-1_49.dll
+0x0000000011720000 - 0x00000000117ce000 	C:\Program Files\MATLAB\R2013a\bin\win64\udd_mi.dll
+0x00007ffa7b970000 - 0x00007ffa7b9b6000 	C:\Program Files\MATLAB\R2013a\bin\win64\boost_serialization-vc100-mt-1_49.dll
+0x00000000117d0000 - 0x0000000011a9e000 	C:\Program Files\MATLAB\R2013a\bin\win64\uiw.dll
+0x000000007a1f0000 - 0x000000007a20d000 	C:\Program Files\MATLAB\R2013a\bin\win64\mwoles05.DLL
+0x0000000011aa0000 - 0x0000000011b0c000 	C:\Program Files\MATLAB\R2013a\bin\win64\comcli.dll
+0x0000000011b10000 - 0x0000000011b1c000 	C:\Program Files\MATLAB\R2013a\bin\win64\mlautoregister.dll
+0x00007ffa7fa70000 - 0x00007ffa7fb1a000 	C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.10240.16384_none_0212ec7eba871e86\COMCTL32.dll
+0x00007ffa7f7a0000 - 0x00007ffa7f7b7000 	C:\windows\SYSTEM32\NETAPI32.dll
+0x0000000061c50000 - 0x0000000061e91000 	C:\Program Files\MATLAB\R2013a\bin\win64\xerces-c_2_7.dll
+0x0000000062660000 - 0x0000000062685000 	C:\Program Files\MATLAB\R2013a\bin\win64\LIBEXPAT.dll
+0x0000000061ac0000 - 0x0000000061c4a000 	C:\Program Files\MATLAB\R2013a\bin\win64\icuin49.dll
+0x0000000011b50000 - 0x0000000012c72000 	C:\Program Files\MATLAB\R2013a\bin\win64\icudt49.dll
+0x00007ffa7f260000 - 0x00007ffa7f288000 	C:\Program Files\MATLAB\R2013a\bin\win64\tbbmalloc.dll
+0x0000000074f40000 - 0x0000000074ff6000 	C:\Program Files\MATLAB\R2013a\bin\win64\udd.dll
+0x0000000062640000 - 0x0000000062657000 	C:\Program Files\MATLAB\R2013a\bin\win64\zlib1.dll
+0x00000000754d0000 - 0x0000000075547000 	C:\Program Files\MATLAB\R2013a\bin\win64\xmlcore.dll
+0x0000000012c80000 - 0x0000000012ca4000 	C:\Program Files\MATLAB\R2013a\bin\win64\graphics_util.dll
+0x0000000072f50000 - 0x000000007318f000 	C:\Program Files\MATLAB\R2013a\bin\win64\hgdatatypes.dll
+0x0000000012cb0000 - 0x0000000012cbe000 	C:\Program Files\MATLAB\R2013a\bin\win64\nativejava_services.dll
+0x0000000075430000 - 0x00000000754ab000 	C:\Program Files\MATLAB\R2013a\bin\win64\profiler.dll
+0x0000000012cc0000 - 0x0000000012f43000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwmathutil.dll
+0x0000000079f40000 - 0x0000000079f66000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwmathrng.dll
+0x000000007a1b0000 - 0x000000007a1d0000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_pcodeio.dll
+0x0000000079b10000 - 0x0000000079b6c000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_ir.dll
+0x000000007a130000 - 0x000000007a158000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_pcodegen.dll
+0x0000000076160000 - 0x00000000761c3000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwspmatrix.dll
+0x0000000078ed0000 - 0x0000000079579000 	C:\Program Files\MATLAB\R2013a\bin\win64\m_parser.dll
+0x0000000012f50000 - 0x0000000012f90000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwhardcopy.dll
+0x0000000012f90000 - 0x0000000012f99000 	C:\Program Files\MATLAB\R2013a\bin\win64\uinone.dll
+0x0000000075c70000 - 0x0000000075cce000 	C:\Program Files\MATLAB\R2013a\bin\win64\libuij.dll
+0x0000000012fa0000 - 0x0000000012fc6000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwnativefiledialogs.dll
+0x0000000062610000 - 0x000000006263b000 	C:\Program Files\MATLAB\R2013a\bin\win64\ATL100.DLL
+0x0000000061560000 - 0x0000000061abd000 	C:\Program Files\MATLAB\R2013a\bin\win64\mfc100.dll
+0x00007ffa8a9c0000 - 0x00007ffa8a9dc000 	C:\windows\SYSTEM32\MPR.dll
+0x00007ffa87d20000 - 0x00007ffa87da4000 	C:\windows\SYSTEM32\WINSPOOL.DRV
+0x0000000076100000 - 0x000000007615a000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmat.dll
+0x0000000075820000 - 0x000000007589e000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwlapack.dll
+0x0000000012fd0000 - 0x0000000013006000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwgbtutils.dll
+0x0000000013010000 - 0x0000000013024000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwgbt.dll
+0x00007ffa880b0000 - 0x00007ffa880c6000 	C:\windows\SYSTEM32\wkscli.dll
+0x00007ffa8a9e0000 - 0x00007ffa8aa06000 	C:\windows\SYSTEM32\srvcli.dll
+0x00007ffa8a9b0000 - 0x00007ffa8a9bc000 	C:\windows\SYSTEM32\netutils.dll
+0x00007ffa7b630000 - 0x00007ffa7b6e8000 	C:\Program Files\MATLAB\R2013a\bin\win64\libtex_base.dll
+0x0000000013030000 - 0x0000000013040000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwmfl_rng.dll
+0x0000000074c10000 - 0x0000000074cf8000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwmathcore.dll
+0x000000007a2f0000 - 0x000000007a307000 	C:\Program Files\MATLAB\R2013a\bin\win64\ir_xfmr.dll
+0x0000000013040000 - 0x0000000013050000 	C:\Program Files\MATLAB\R2013a\bin\win64\mtok.dll
+0x0000000013050000 - 0x000000001305c000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwplatform_res.dll
+0x00007ffa8b6b0000 - 0x00007ffa8b6d8000 	C:\windows\SYSTEM32\bcrypt.dll
+0x00007ffa88030000 - 0x00007ffa88037000 	C:\windows\SYSTEM32\MSIMG32.dll
+0x0000000072d30000 - 0x0000000072f38000 	C:\Program Files\MATLAB\R2013a\bin\win64\hdf5dll.dll
+0x000000007a310000 - 0x000000007a325000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwbinder.dll
+0x0000000013060000 - 0x000000001306b000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwompwrapper.dll
+0x0000000075ea0000 - 0x0000000075f02000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwcholmod.dll
+0x0000000013090000 - 0x000000001309d000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwamd.dll
+0x00000000130a0000 - 0x00000000130ac000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwcolamd.dll
+0x000000007a290000 - 0x000000007a2a3000 	C:\Program Files\MATLAB\R2013a\bin\win64\libmwblas.dll
+0x0000000063ce0000 - 0x0000000063d83000 	C:\windows\WinSxS\amd64_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.9158_none_08e47e47a83d53d6\MSVCR90.dll
+0x00007ffa8eaf0000 - 0x00007ffa8eb26000 	C:\windows\system32\IMM32.DLL
+0x00007ffa8e510000 - 0x00007ffa8e66c000 	C:\windows\system32\MSCTF.dll
+0x00007ffa8a060000 - 0x00007ffa8a0f6000 	C:\windows\SYSTEM32\UxTheme.dll
+0x00007ffa88f20000 - 0x00007ffa88f42000 	C:\windows\system32\dwmapi.dll
+0x000000005d360000 - 0x000000005d36d000 	C:\Program Files\MATLAB\R2013a\bin\win64\MFC100ENU.DLL
+0x0000000014e90000 - 0x0000000014ede000 	C:\Program Files\MATLAB\R2013a\bin\win64\MVMLocal.dll
+
+VM Arguments:
+jvm_args: -XX:PermSize=32m -Xms64m -XX:NewRatio=3 -XX:MaxPermSize=128m -Xmx196m -XX:MaxDirectMemorySize=2147400000 -Dsun.java2d.noddraw=true -Dsun.awt.nopixfmt=true -Xshare:off -Xrs -Dsun.awt.disableMixing=true -Djava.library.path=C:\Program Files\MATLAB\R2013a\bin\win64;C:\Program Files\MATLAB\R2013a\sys\jxbrowser\win64\lib vfprintf abort 
+java_command: <unknown>
+Launcher Type: generic
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk1.8.0_131
+PATH=C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Broadcom\Broadcom 802.11 Network Adapter;C:\Program Files (x86)\Intel\iCLS Client\;C:\Program Files\Intel\iCLS Client\;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Intel\IntelSGXPSW\bin\x64\Release\;C:\Program Files\Intel\IntelSGXPSW\bin\win32\Release\;C:\Program Files (x86)\Skype\Phone\;C:\Program Files\Java\jdk1.8.0_131\bin;C:\Program Files\Android\Android Studio\bin;C:\Python27;C:\Python27\Scripts;C:\Program Files\MATLAB\R2013a\runtime\win64;C:\Program Files\MATLAB\R2013a\bin;C:\Program Files\MATLAB\R2008a\bin;C:\Program Files\MATLAB\R2008a\bin\win64
+USERNAME=hp
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 78 Stepping 3, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows NT 6.2 Build 9200 
+
+CPU:total 4 (8 cores per cpu, 2 threads per core) family 6 model 78 stepping 3, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, ht
+
+Memory: 4k page, physical 8223584k(3350016k free), swap 11762528k(7188004k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (14.3-b01) for windows-amd64 JRE (1.6.0_17-b04), built on Oct 11 2009 00:46:08 by "java_re" with MS VC++ 8.0
+
+time: Sun Nov 12 18:54:16 2017
+elapsed time: 2885 seconds
+
